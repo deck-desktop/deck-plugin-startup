@@ -8,7 +8,7 @@ export function register(server: McpServer, deck: DeckMcp) {
   const { z, ok, weekday, readJson, writeJson, ALL_DAYS } = deck;
 
   server.tool(
-    "deck_add_startup",
+    "add_startup",
     "Add a startup program that launches at logon within a day + time window.",
     {
       name: z.string(),
@@ -30,7 +30,7 @@ export function register(server: McpServer, deck: DeckMcp) {
   );
 
   server.tool(
-    "deck_set_startup_enabled",
+    "set_startup_enabled",
     "Enable or disable a startup program by name.",
     { name: z.string(), enabled: z.boolean() },
     async ({ name, enabled }) => {
@@ -44,7 +44,7 @@ export function register(server: McpServer, deck: DeckMcp) {
   );
 
   server.tool(
-    "deck_remove_startup",
+    "remove_startup",
     "Remove a startup program by name.",
     { name: z.string() },
     async ({ name }) => {

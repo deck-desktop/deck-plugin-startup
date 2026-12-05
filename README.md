@@ -19,5 +19,5 @@ The list is kept in `data\startup\startup.json` in Deck's config folder.
 
 ## For agents
 
-The plugin brings `deck_add_startup` (which adds a program, or replaces one with the same name),
-`deck_set_startup_enabled` and `deck_remove_startup` to Deck's MCP server.
+The plugin brings `add_startup` (which adds a program, or replaces one with the same name),
+`set_startup_enabled` and `remove_startup` to Deck's MCP server.
