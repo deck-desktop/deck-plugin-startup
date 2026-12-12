@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0 (unreleased)
+## 1.3.0 (2026-12-12)
 
 - Its MCP tools lost the `deck_` prefix: `add_startup`, `remove_startup`, `set_startup_enabled` (was
   `deck_add_startup`, `deck_remove_startup`, `deck_set_startup_enabled`). An "always allow" rule
