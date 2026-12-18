@@ -10,7 +10,7 @@ import { TextInput, TimeInput, DayPicker, Toggle, ConfirmDialog, type ConfirmSta
 import { AppCombo } from "./AppCombo";
 import { fmtTime } from "./timeFormat";
 
-function summarizeDays(days: string[]): string {
+export function summarizeDays(days: string[]): string {
   if (days.length === 7) return "Every day";
   const wd = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
   if (days.length === 5 && wd.every((d) => days.includes(d))) return "Mon–Fri";
@@ -18,7 +18,7 @@ function summarizeDays(days: string[]): string {
 }
 
 // Would this program launch right now (today in Days, now within Start–End)?
-function launchesNow(p: StartupProgram): boolean {
+export function launchesNow(p: StartupProgram): boolean {
   if (!p.Enabled) return false;
   const now = new Date();
   const today = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][now.getDay()];

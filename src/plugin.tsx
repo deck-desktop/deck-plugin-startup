@@ -10,3 +10,9 @@ export default function Tab() {
     </div>
   );
 }
+
+// A pane as well as a tab, as every tool can be; and so the phone's + offers it too.
+export const PaneView = () => <Tab />;
+
+// Its tab on Deck's phone app: the programs and a screen for each, drawn for a phone (mobile/Mobile.tsx).
+export { Mobile } from "./mobile/Mobile";
